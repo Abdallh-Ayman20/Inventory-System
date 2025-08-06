@@ -1,0 +1,57 @@
+﻿@model Product
+
+<div class="col-lg-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+
+            <h4 class="card-title text-center">Product Details</h4>
+
+            <br />
+            <hr />
+            <br />
+
+            <table class="table table-striped text-center">
+                <thead>
+                    <tr>
+                        <th>@Html.DisplayNameFor(e => e.ImagePath)</th>
+                        <th>@Html.DisplayNameFor(e => e.ProductId)</th>
+                        <th>@Html.DisplayNameFor(e => e.Title)</th>
+                        <th>@Html.DisplayNameFor(e => e.Price)</th>
+                        <th>@Html.DisplayNameFor(e => e.Quantity)</th>
+                        <th>@Html.DisplayNameFor(e => e.Description)</th>
+                        <th>@Html.DisplayNameFor(e => e.Category.Name)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="py-1">
+                            <img src="~/Images/Products/@Model.ImagePath" alt="image" style="max-width: 80px; max-height: 80px;">
+                        </td>
+                        <td>@Model.ProductId</td>
+                        <td>@Model.Title</td>
+                        <td>@Model.Price</td>
+                        <td>@Model.Quantity</td>
+                        <td>@Model.Description</td>
+                        <td>@Model.Category.Name</td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+            <div class="d-flex justify-content-center gap-3 mt-4">
+                <a asp-controller="Product" asp-action="Edit" asp-route-id="@Model.ProductId" class="btn btn-warning">Edit</a>
+
+                <form asp-controller="Product" asp-action="Delete" asp-route-id="@Model.ProductId" method="post" onsubmit="return confirm('Are you sure you want to delete this item?')">
+                    <button type="submit" class="btn btn-danger">Delete</button>
+                </form>
+
+                <a asp-controller="Product" asp-action="Index" class="btn btn-secondary">Back</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+

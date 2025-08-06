@@ -1,0 +1,53 @@
+﻿@model IEnumerable<User>
+
+<br />
+
+<div class="d-flex justify-content-center">
+    <h2 class="text-success">User Portal</h2>
+</div>
+
+<br />
+<hr />
+<br />
+
+<table class="table text-center">
+    <thead>
+        <tr>
+            <th scope="col">@Html.DisplayNameFor(e => e.UserId)</th>
+            <th scope="col">@Html.DisplayNameFor(e => e.FirstName)</th>
+            <th scope="col">@Html.DisplayNameFor(e => e.LastName)</th>
+            <th scope="col">@Html.DisplayNameFor(e => e.Email)</th>
+            <th scope="col">@Html.DisplayNameFor(e => e.Password)</th>
+            <th scope="col">@Html.DisplayNameFor(e => e.isLogged)</th>
+
+            <th scope="col">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <th scope="row">@item.UserId</th>
+                <td scope="row">@item.FirstName</td>
+                <td scope="row">@item.LastName</td>
+                <td scope="row">@item.Email</td>
+                <td scope="row">@item.Password</td>
+                <td scope="row">@item.isLogged</td>
+                <td>
+                    @* <a asp-controller="User" asp-action="Details" asp-route-id="@item.ProductId" class="btn btn-primary mx-2">Details</a>
+                    <a asp-controller="User" asp-action="Edit" asp-route-id="@item.ProductId" class="btn btn-secondary mx-2">Edit</a> *@
+
+                <td scope="col">
+                    @* confirm delete *@
+                    <form asp-controller="User" asp-action="Delete" asp-route-id="@item.UserId" method="post" onsubmit="return confirm('Are you sure uou want to delete this item?')">
+                        <button type="submit" class="btn btn-danger">Delete</button>
+                    </form>
+                </td>              
+                </td>
+            </tr>
+        }
+    </tbody>
+    <tfoot>
+        <a asp-controller="User" asp-action="Register" class="btn btn-success">Add User</a>
+    </tfoot>
+</table>

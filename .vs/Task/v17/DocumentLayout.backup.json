@@ -1,0 +1,212 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Asp.Net MVC Projects\\Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|f:\\asp.net mvc projects\\task\\dotnetproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|solutionrelative:dotnetproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|f:\\asp.net mvc projects\\task\\dotnetproject\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|solutionrelative:dotnetproject\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FAA7CDC-B98E-478B-A5E4-0B7E5BB84A2F}|BL\\BL.csproj|f:\\asp.net mvc projects\\task\\bl\\clsuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FAA7CDC-B98E-478B-A5E4-0B7E5BB84A2F}|BL\\BL.csproj|solutionrelative:bl\\clsuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FAA7CDC-B98E-478B-A5E4-0B7E5BB84A2F}|BL\\BL.csproj|f:\\asp.net mvc projects\\task\\bl\\clsproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FAA7CDC-B98E-478B-A5E4-0B7E5BB84A2F}|BL\\BL.csproj|solutionrelative:bl\\clsproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|f:\\asp.net mvc projects\\task\\dotnetproject\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|solutionrelative:dotnetproject\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FAA7CDC-B98E-478B-A5E4-0B7E5BB84A2F}|BL\\BL.csproj|f:\\asp.net mvc projects\\task\\bl\\clscategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FAA7CDC-B98E-478B-A5E4-0B7E5BB84A2F}|BL\\BL.csproj|solutionrelative:bl\\clscategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|f:\\asp.net mvc projects\\task\\dotnetproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|solutionrelative:dotnetproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|f:\\asp.net mvc projects\\task\\dotnetproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BAF3E64-7C2B-456A-8A2E-1414F8188C9F}|DotNetProject\\DotNetProject.csproj|solutionrelative:dotnetproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDC7D0A-9FB0-4A0D-822A-418A4B80408D}|Models\\Models.csproj|f:\\asp.net mvc projects\\task\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDDC7D0A-9FB0-4A0D-822A-418A4B80408D}|Models\\Models.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDC7D0A-9FB0-4A0D-822A-418A4B80408D}|Models\\Models.csproj|f:\\asp.net mvc projects\\task\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDDC7D0A-9FB0-4A0D-822A-418A4B80408D}|Models\\Models.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDDC7D0A-9FB0-4A0D-822A-418A4B80408D}|Models\\Models.csproj|f:\\asp.net mvc projects\\task\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDDC7D0A-9FB0-4A0D-822A-418A4B80408D}|Models\\Models.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Program.cs",
+              "RelativeDocumentMoniker": "DotNetProject\\Program.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Program.cs",
+              "RelativeToolTip": "DotNetProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:14:27.015Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DotNetProject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DotNetProject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADoAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T12:35:06.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClsUser.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\BL\\ClsUser.cs",
+              "RelativeDocumentMoniker": "BL\\ClsUser.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\BL\\ClsUser.cs",
+              "RelativeToolTip": "BL\\ClsUser.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAUwGsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:33:43.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DotNetProject\\Controllers\\UserController.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DotNetProject\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAuwE0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:33:20.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClsProduct.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\BL\\ClsProduct.cs",
+              "RelativeDocumentMoniker": "BL\\ClsProduct.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\BL\\ClsProduct.cs",
+              "RelativeToolTip": "BL\\ClsProduct.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAkwGIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:32:53.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "DotNetProject\\Controllers\\ProductController.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "DotNetProject\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwEYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:32:20.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClsCategory.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\BL\\ClsCategory.cs",
+              "RelativeDocumentMoniker": "BL\\ClsCategory.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\BL\\ClsCategory.cs",
+              "RelativeToolTip": "BL\\ClsCategory.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwD4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:31:06.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "DotNetProject\\Controllers\\CategoryController.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\DotNetProject\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "DotNetProject\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:30:55.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:30:50.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:30:47.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "F:\\Asp.Net MVC Projects\\Task\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "F:\\Asp.Net MVC Projects\\Task\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:30:44.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

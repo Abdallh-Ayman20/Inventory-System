@@ -1,0 +1,44 @@
+﻿@model IEnumerable<Category>
+
+
+<div class="col-lg-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Category Table</h4>
+
+            <br />
+            <hr />
+            <br />
+
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>@Html.DisplayNameFor(e => e.Name)</th>
+                        <th class="text-end" scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td> @item.Name</td>
+                            <td class="text-end">
+                                <a asp-controller="Category" asp-action="Details" asp-route-id="@item.CategoryId" class="btn btn-primary mx-1">Details</a>
+                                <a asp-controller="Category" asp-action="Edit" asp-route-id="@item.CategoryId" class="btn btn-secondary mx-1">Edit</a>
+
+                            <td scope="col">
+                                <form asp-controller="Category" asp-action="Delete" asp-route-id="@item.CategoryId" method="post" onsubmit="return confirm('Are you sure uou want to delete this item?')">
+                                    <button type="submit" class="btn btn-danger">Delete</button>
+                                </form>
+                            </td>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+                <tfoot>
+                    <a asp-controller="Category" asp-action="Edit" class="btn btn-success">Add Category</a>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+</div>

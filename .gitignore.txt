@@ -1,0 +1,11 @@
+bin/
+obj/
+*.log
+*.user
+*.suo
+.vs/
+*.db
+*.sqlite
+*.cache
+*.class
+*.tmp
